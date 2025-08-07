@@ -1,0 +1,399 @@
+*{
+    margin: 0;
+    font-family: ARIAL;
+    box-sizing: border-box;
+}
+.NAVBAR{
+    height: 60PX;
+    background-color: #0F1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.NAV-LOGO{
+    height: 50PX;
+    width: 100PX;
+}
+
+.LOGO{
+    background-image: url(AMAZONLOGO.png);
+    background-size: COVER;
+    height: 50PX;
+    width: 100PX;
+}
+.BODER{
+    border: 1.5PX solid transparent;
+}
+.BODER:hover{
+    border: 1.5PX solid white;
+}
+
+/** BOX-TWO**/
+
+.ADD1{
+    color: #CCCCCC;
+    font-size: 0.85REM;
+    margin-left: 15PX;
+}
+.ADD2{
+font-size: 1REM;
+margin-left: 3PX;
+}
+.ADD-ICON{
+    display:  flex;
+    align-items: center;
+}
+
+/** BOX TREE**/
+.NAV-SARCH{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(226, 226, 17);
+    width: 620PX;
+    height: 40PX;
+    border-radius: 4PX;
+}
+.SARCH-SELCT{
+    background-color: #F3F3F3;
+    width: 50PX;
+    text-align: center;
+    border-top-left-radius: 4PX;
+    border-bottom-left-radius: 4PX;
+    border: none;
+}
+.SARCH-INPUT{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+.SARCH-ICON{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+    background-color: #febd68;
+    border-top-right-radius: 4PX;
+    border-bottom-right-radius: 4PX;
+    color: #0F1111;
+}
+.NAV-SARCH:hover{
+    border: 2px solid orange;
+}
+
+/** BOX FOUR **/
+span{
+    font-size: 0.7rem;
+}
+.NAV-1{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/** BOX SIX **/
+.NAV-CARD i{
+    font-size: 30PX;
+}
+.NAV-CARD{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+/**panel**/
+.PANEL{
+    height: 40PX;
+    background-color: #222F3D;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.PANEL-OPS P{
+    display: inline;
+    margin-left: 15PX;
+}
+
+
+.PANEL-OPS{
+    width: 70%;
+    font-size: 0.85REM;
+}
+.PANEL-DIL{
+    font-size: 0.9REM;
+    font-weight: 700;
+}
+
+/**HERO SECTION**/
+.HERO-SECTION{
+    background-image: url(HERO.png);
+    background-size: cover;
+    height: 350PX;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+.HERO-MSG{
+    background-color: white;
+    color: black;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    width: 80%;
+    margin-bottom: 24PX;
+    
+}
+.HERO-MSG a{
+    color: #007185;
+}
+/**SHOP SECTION**/
+.SHOP-SECTION{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #E2E7E6;
+}
+.BOX{
+    height: 400PX;
+    width: 24%;
+    background-color: white;
+    padding: 20PX 0PX 15PX;
+    margin-top: 15PX;
+   
+}
+.BOX-IMG{
+ background-size: cover;
+    height: 300PX;
+}
+.BOX-CONTECT{
+    margin-left: 1REM;
+    margin-right: 1REM;
+}
+.BOX-CONTECT P{
+color: #007185;
+}
+/**START FOOTER**/
+footer{
+margin-top: 15PX;
+}
+.F1{
+    background-color: #37475A;
+    color: white;
+    height: 50PX;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85REM;
+}
+.F2{
+    background-color: #222F3D;
+    color: white;
+    height: 500PX;
+    display: flex;
+    justify-content: space-evenly;
+}
+UL A{
+    display: block;
+    font-size: 0.85REM;
+    margin-top: 10PX;
+    color: #DDDDDD;
+    
+}
+UL{
+    margin-top: 20PX;
+}
+.F3{
+    background-color: #222F3D;
+    color: white;
+    border-top: 0.5PX solid white;
+    height: 70PX;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    
+}
+.LOGO1{
+    background-image: url(AMAZONLOGO.png);
+    background-size: cover;
+    height: 50PX;
+    width: 100PX;
+}
+.F4{
+    background-color: #0F1111;
+    color: white;
+    height: 80PX;
+    font-size: 0.7REM;
+    text-align: center;
+}
+.PAGE{
+    padding-top: 25PX;
+    
+}
+.COPY{ 
+    padding-top: 5PX;
+}
+
+
+/* ======= SMALL DEVICES (MOBILE) ======= */
+@media (max-width: 600px) {
+
+  .NAVBAR {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px;
+    justify-content: space-between;
+  }
+
+  .NAV-SARCH {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .PANEL {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .PANEL-OPS {
+    width: 100%;
+    text-align: center;
+  }
+
+  .PANEL-OPS p {
+    display: block;
+    margin: 8px 0;
+  }
+
+  .HERO-SECTION {
+    height: 200px;
+    background-position: center;
+  }
+
+  .HERO-MSG {
+    font-size: 0.75rem;
+    padding: 0 10px;
+    text-align: center;
+    width: 95%;
+  }
+
+  .SHOP-SECTION {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .BOX {
+    width: 90%;
+  }
+
+  .F2 {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .F2 UL {
+    margin-bottom: 20px;
+  }
+
+  .F3, .F4 {
+    font-size: 0.65rem;
+  }
+
+  .NAV-RETURN, .NAV-SING {
+    font-size: 0.75rem;
+  }
+}
+
+
+/* ======= MEDIUM DEVICES (TABLET) ======= */
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .NAVBAR {
+    flex-wrap: wrap;
+    height: auto;
+    justify-content: space-between;
+    padding: 10px;
+  }
+
+  .NAV-SARCH {
+    width: 90%;
+    margin-top: 10px;
+  }
+
+  .PANEL {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px;
+  }
+
+  .PANEL-OPS {
+    width: 100%;
+    text-align: center;
+  }
+
+  .PANEL-OPS p {
+    margin: 8px;
+  }
+
+  .SHOP-SECTION {
+    justify-content: center;
+  }
+
+  .BOX {
+    width: 45%;
+  }
+
+  .F2 {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .F2 UL {
+    width: 45%;
+    margin-bottom: 20px;
+    margin-left: 0 !important;
+  }
+}
+
+.ul,p,a{
+  margin-left: -32px;
+}
+
+/* ======= LARGE DEVICES (DESKTOP) ======= */
+@media (min-width: 901px) and (max-width: 1200px) {
+  .BOX {
+    width: 30%;
+  }
+
+  .NAV-SARCH {
+    width: 500px;
+  }
+
+  .PANEL-OPS {
+    font-size: 0.8rem;
+  }
+}
+
+/* Hide menu on small screens */
+@media (max-width: 768px) {
+  #menu-links {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+    text-align: center;
+  }
+
+  #menu-links.active {
+    display: flex;
+  }
+
+  #menu-toggle {
+    cursor: pointer;
+  }
+}

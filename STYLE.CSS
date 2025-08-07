@@ -360,9 +360,6 @@ UL{
   }
 }
 
-.ul,p,a{
-  margin-left: -32px;
-}
 
 /* ======= LARGE DEVICES (DESKTOP) ======= */
 @media (min-width: 901px) and (max-width: 1200px) {
